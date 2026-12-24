@@ -1,0 +1,97 @@
+name: Daily question-bank update and validation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 20 * * *" # 02:00 IST daily
+  push:
+    paths:
+      - "data/questions.json"
+      - "data/inbox/questions.json"
+      - "question-bank-upload/**"
+      - "question-documents/**"
+      - "question-pdfs/**"
+      - "scripts/import_documents.py"
+      - "scripts/append_questions.py"
+      - "scripts/import_open_datasets.py"
+      - "scripts/discover_google_mcq_sources.py"
+      - "data/external_mcq_sources.json"
+      - ".github/workflows/daily-question-update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: question-bank-update
+  cancel-in-progress: false
+
+jobs:
+  update-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Discover course-wise MCQ source pages through Google Search (metadata only)
+        env:
+          GOOGLE_CSE_API_KEY: ${{ secrets.GOOGLE_CSE_API_KEY }}
+          GOOGLE_CSE_CX: ${{ secrets.GOOGLE_CSE_CX }}
+        run: python scripts/discover_google_mcq_sources.py
+
+      - name: Install PDF and Word extraction tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr poppler-utils libreoffice-writer
+          python -m pip install --upgrade pip
+          python -m pip install pdfplumber python-docx pdf2image pytesseract
+
+      - name: Extract MCQs from uploaded PDF and Word documents
+        run: python scripts/import_documents.py
+
+      - name: Import supported MCQs from licensed public dataset
+        run: python scripts/import_open_datasets.py
+
+      - name: Append new approved questions
+        env:
+          QUESTION_FEED_URLS: ${{ vars.QUESTION_FEED_URLS }}
+        run: python scripts/append_questions.py
+
+      - name: Validate complete question bank
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          items = json.loads(Path("data/questions.json").read_text(encoding="utf-8"))
+          assert isinstance(items, list)
+          ids, normalized = set(), set()
+          for q in items:
+              for key in ("id","category","topic","difficulty","question","options","correct_answer","explanation"):
+                  assert key in q, f"Missing {key}: {q.get('id')}"
+              assert q["id"] not in ids, f"Duplicate ID: {q['id']}"
+              ids.add(q["id"])
+              assert len(q["options"]) == 4, f"Expected four options: {q['id']}"
+              assert isinstance(q["correct_answer"], int) and 0 <= q["correct_answer"] < 4
+              fingerprint = " ".join(q["question"].lower().split())
+              assert fingerprint not in normalized, f"Duplicate question text: {q['id']}"
+              normalized.add(fingerprint)
+          print(f"Validated {len(items)} questions.")
+          PY
+
+      - name: Commit appended questions
+        run: |
+          if ! git diff --quiet -- data/questions.json data/discovered_mcq_sources.json data/document_import_report.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/questions.json data/discovered_mcq_sources.json data/document_import_report.json
+            git commit -m "Daily append of new placement questions"
+            git push
+          else
+            echo "No new questions to append."
+          fi
