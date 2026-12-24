@@ -1,6 +1,21 @@
 {
-  "pdf_files_found": 0,
+  "pdf_files_found": 2,
   "new_questions_added": 0,
   "total_questions": 75,
-  "files": []
+  "files": [
+    {
+      "file": "question-pdfs/QA LR product-aptitude_problems.pdf",
+      "status": "processed",
+      "extracted": 0,
+      "skipped_without_answer": 0,
+      "note": "Only questions with a matched answer key were imported. Check category/topic tags and explanations."
+    },
+    {
+      "file": "question-pdfs/QA LR service-aptitude_problems.pdf",
+      "status": "processed",
+      "extracted": 0,
+      "skipped_without_answer": 3,
+      "note": "Only questions with a matched answer key were imported. Check category/topic tags and explanations."
+    }
+  ]
 }
