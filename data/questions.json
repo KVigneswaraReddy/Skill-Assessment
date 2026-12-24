@@ -1459,5 +1459,1066 @@
       "Vocabulary in Context",
       "Easy"
     ]
+  },
+  {
+    "id": "CODEPREP-JS-BUG-ASYNC-MISSING-AWAIT-TRYCATCH",
+    "category": "JavaScript",
+    "language": "JavaScript",
+    "company": "General practice",
+    "topic": "async-error-handling",
+    "difficulty": "Hard",
+    "question_type": "Imported licensed MCQ",
+    "question": "This is meant to catch a failure from `fetchData()`, but the rejection escapes the `try/catch` as an unhandled rejection. What is the bug?",
+    "code": "async function load() {\n  try {\n    return fetchData();\n  } catch (err) {\n    console.error('failed', err);\n  }\n}",
+    "options": [
+      "`return fetchData()` is not awaited, so the rejection settles outside the `try`",
+      "`catch` must declare the error as `(error)` not `(err)`",
+      "`try/catch` cannot be used inside an `async` function",
+      "`console.error` swallows the error and must be `throw err`"
+    ],
+    "correct_answer": 0,
+    "explanation": "Returning a promise without `await` hands the still-pending promise to the caller; it rejects later, after the `try` block has already exited, so the `catch` never sees it. Use `return await fetchData()` so the rejection is thrown inside the `try`.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "async-error-handling",
+      "async-await"
+    ]
+  },
+  {
+    "id": "CODEPREP-TS-MCQ-UNION-TYPE-MEANING",
+    "category": "TypeScript",
+    "language": "typescript",
+    "company": "General practice",
+    "topic": "union-intersection",
+    "difficulty": "Intro",
+    "question_type": "Imported licensed MCQ",
+    "question": "What does the type `string | number` mean for a variable?",
+    "code": "",
+    "options": [
+      "Its value may be a `string` OR a `number` at any given time",
+      "Its value must be both a `string` and a `number` simultaneously",
+      "It is an array containing strings and numbers",
+      "It is a `string` that can be converted to a `number`"
+    ],
+    "correct_answer": 0,
+    "explanation": "A union type `A | B` means the value is one of the constituent types at any moment. To use type-specific members you must first narrow it (e.g. with `typeof`). An intersection (`A & B`) would require both at once.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "union-intersection"
+    ]
+  },
+  {
+    "id": "CODEPREP-TS-MCQ-DTS-PURPOSE",
+    "category": "TypeScript",
+    "language": "typescript",
+    "company": "General practice",
+    "topic": "declaration-files",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "What is a `.d.ts` declaration file?",
+    "code": "",
+    "options": [
+      "A file containing only type declarations — no runtime code — that lets the compiler type-check usage of a library implemented in plain JavaScript",
+      "A compiled bundle that packages a library's JavaScript implementation together with its types in one file",
+      "A per-package configuration file that tells the compiler which strict checks to apply to that dependency",
+      "An incremental-build cache the compiler writes to speed up subsequent compilations"
+    ],
+    "correct_answer": 0,
+    "explanation": "A `.d.ts` file holds *ambient* declarations (`declare …`): pure type information with no executable code, so it contributes nothing to the emitted JavaScript. It describes the shape of values that exist elsewhere — typically a plain-JS library — so the checker can verify your usage. Publishing a `.d.ts` next to compiled JS (referenced from the package's `types` field) is how packages ship their own types. The build cache is `.tsbuildinfo`, not `.d.ts`.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "declaration-files"
+    ]
+  },
+  {
+    "id": "CODEPREP-TS-MCQ-OPTIONAL-CHAINING-TYPE",
+    "category": "TypeScript",
+    "language": "typescript",
+    "company": "General practice",
+    "topic": "type-guards",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "For `const u: { name?: string } = {}`, what is the type of `u.name?.toUpperCase()`?",
+    "code": "",
+    "options": [
+      "`string | undefined`",
+      "`string`",
+      "`undefined`",
+      "It is a compile error because `name` may be undefined"
+    ],
+    "correct_answer": 0,
+    "explanation": "Optional chaining short-circuits to `undefined` when `u.name` is `undefined`, otherwise it yields the `string` result of `.toUpperCase()`. The overall type is therefore `string | undefined`.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "type-guards"
+    ]
+  },
+  {
+    "id": "CODEPREP-TS-MCQ-STANDARD-DECORATOR-SIGNATURE",
+    "category": "TypeScript",
+    "language": "typescript",
+    "company": "General practice",
+    "topic": "standard-decorators",
+    "difficulty": "Expert",
+    "question_type": "Imported licensed MCQ",
+    "question": "How does a TypeScript 5.0 standard (TC39 Stage 3) decorator differ from a legacy `experimentalDecorators` one?",
+    "code": "",
+    "options": [
+      "A standard decorator is called as `(value, context)` where `context` carries `kind`, `name`, `addInitializer`, etc.; it has no parameter-index form and no built-in metadata argument, unlike the legacy `(target, key, descriptor)` shape",
+      "Standard decorators still use `(target, propertyKey, descriptor)` but rename the third argument to `context`",
+      "Standard decorators can only be applied to classes, never to methods or fields",
+      "Standard and legacy decorators are byte-for-byte identical; the 5.0 change was purely internal to the compiler"
+    ],
+    "correct_answer": 0,
+    "explanation": "TS 5.0 implemented the TC39 Stage 3 decorator proposal. A standard decorator receives two arguments: the decorated `value` (the method, the class, an accessor pair, etc.) and a `context` object describing it (`kind`, `name`, `static`, `private`, `addInitializer`, and accessors). This differs from the legacy `experimentalDecorators` form `(target, propertyKey, descriptor)`. Standard decorators have no parameter decorators (parameter decorators stay legacy-only) and no built-in `reflect-metadata` argument — the `emitDecoratorMetadata` mechanism belongs to the legacy implementation.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "standard-decorators"
+    ]
+  },
+  {
+    "id": "CODEPREP-REACT-MCQ-USEEFFECT-EMPTY-DEPS",
+    "category": "React",
+    "language": "react",
+    "company": "General practice",
+    "topic": "useeffect-deps",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "When does the effect in `useEffect(fn, [])` run?",
+    "code": "",
+    "options": [
+      "After the first render (on mount), and never again",
+      "After every render",
+      "Synchronously before the first render",
+      "Only when the component unmounts"
+    ],
+    "correct_answer": 0,
+    "explanation": "An empty dependency array means the effect has no dependencies that change, so it runs once after mount. Its optional cleanup runs on unmount.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "useeffect-deps"
+    ]
+  },
+  {
+    "id": "CODEPREP-REACT-MCQ-USESTATE-ASYNC-BATCHING",
+    "category": "React",
+    "language": "react",
+    "company": "General practice",
+    "topic": "usestate",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "Immediately after calling `setCount(count + 1)`, what does reading `count` on the next line return (within the same event handler)?",
+    "code": "",
+    "options": [
+      "The old value — the state variable does not change until the next render",
+      "The new value, because `setCount` updates `count` synchronously",
+      "`undefined`, because state is cleared during the update",
+      "It depends on whether the component is wrapped in `React.memo`"
+    ],
+    "correct_answer": 0,
+    "explanation": "State setters schedule a re-render; they do not mutate the existing `count` binding. Within the same render/handler `count` keeps its current value, and the updated value is only visible in the next render. This is why updater functions are needed for sequential updates.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "usestate"
+    ]
+  },
+  {
+    "id": "CODEPREP-REACT-MCQ-USEACTIONSTATE-PURPOSE",
+    "category": "React",
+    "language": "react",
+    "company": "General practice",
+    "topic": "form-actions",
+    "difficulty": "Hard",
+    "question_type": "Imported licensed MCQ",
+    "question": "What does `const [state, formAction, isPending] = useActionState(action, initialState)` give you?",
+    "code": "",
+    "options": [
+      "It memoizes `action` so its identity is stable across renders, like `useCallback`",
+      "It wraps an async action so React tracks the pending flag and the value the action returns, exposing both as state plus a `formAction` to wire to a `<form>`",
+      "It registers a global reducer that every component in the tree can dispatch to",
+      "It runs `action` once on mount and caches the result for the component's lifetime"
+    ],
+    "correct_answer": 1,
+    "explanation": "`useActionState` is built for form/action UX: you give it an action `(previousState, formData) => newState` and an initial state, and it returns the latest returned state, a wrapped `formAction` to pass to `<form action={…}>` (or a button `formAction`), and an `isPending` boolean while the action runs. That removes the boilerplate of a separate `useState` for the result plus a `useState`/`useTransition` for the pending flag. It is not a memoizer (`useCallback`), not a global store, and it does not run once-and-cache.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "form-actions"
+    ]
+  },
+  {
+    "id": "CODEPREP-REACT-BUG-EFFECT-RACE-NO-GUARD",
+    "category": "React",
+    "language": "tsx",
+    "company": "General practice",
+    "topic": "effect-races",
+    "difficulty": "Expert",
+    "question_type": "Imported licensed MCQ",
+    "question": "`query` changes as the user types. Results sometimes show stale data from an earlier query. What is the underlying problem?",
+    "code": "function Search({ query }) {\n  const [results, setResults] = useState([]);\n  useEffect(() => {\n    fetch(`/api?q=${query}`)\n      .then((r) => r.json())\n      .then(setResults);\n  }, [query]);\n  return <List items={results} />;\n}",
+    "options": [
+      "There is no cleanup to ignore in-flight responses, so a slower earlier request can resolve after a newer one and overwrite it (race condition)",
+      "`query` should not be in the dependency array",
+      "`useState([])` cannot hold an array",
+      "`fetch` must be awaited at the top level of the effect"
+    ],
+    "correct_answer": 0,
+    "explanation": "Each keystroke starts a new request, but responses can arrive out of order; without a cleanup that sets an `ignore` flag (or aborts via `AbortController`), an older, slower response can call `setResults` after the newer one and win. The deps are correct — the missing cleanup is the bug.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "effect-races"
+    ]
+  },
+  {
+    "id": "CODEPREP-WEB-MCQ-QUERYSELECTOR-FIRST",
+    "category": "Web Platform",
+    "language": "web-platform",
+    "company": "General practice",
+    "topic": "dom-traversal",
+    "difficulty": "Intro",
+    "question_type": "Imported licensed MCQ",
+    "question": "Given several `<button class=\"btn\">` elements, what does `document.querySelector(\".btn\")` return?",
+    "code": "",
+    "options": [
+      "The first matching element, or `null` if none match",
+      "A live `HTMLCollection` of all matching elements",
+      "A static `NodeList` of all matching elements",
+      "An array of all matching elements"
+    ],
+    "correct_answer": 0,
+    "explanation": "`querySelector` returns only the first element matching the CSS selector (in document order), or `null` if there are no matches. To get all matches use `querySelectorAll`, which returns a static `NodeList`.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "dom-traversal"
+    ]
+  },
+  {
+    "id": "CODEPREP-WEB-BUG-POPOVER-MISSING-ATTRIBUTE",
+    "category": "Web Platform",
+    "language": "html",
+    "company": "General practice",
+    "topic": "popover-api",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "Clicking the button should open the menu using the Popover API, but nothing happens (and no error is thrown). Why?",
+    "code": "<button popovertarget=\"menu\">Open menu</button>\n<div id=\"menu\" class=\"menu\" hidden>\n  <a href=\"/profile\">Profile</a>\n</div>",
+    "options": [
+      "The `<div>` is missing the `popover` attribute, so it isn't a popover and `popovertarget` has nothing to control",
+      "`popovertarget` must reference the element by class, not `id`",
+      "A `<button>` cannot be a popover invoker; it must be an `<a>`",
+      "Popovers require `type=\"button\"` or the form submits instead"
+    ],
+    "correct_answer": 0,
+    "explanation": "`popovertarget` only does something when its target is an actual popover — i.e. the element carries the `popover` attribute. Here the `<div>` has `hidden` but not `popover`, so the button controls nothing and the click is a silent no-op. Fix: `<div id=\"menu\" popover>` (and drop the manual `hidden`/`display:none` — a popover is hidden by default and the browser manages its visibility in the top layer). `popovertarget` correctly references the `id`, a `<button>` is a valid invoker, and popover invoker buttons don't submit forms.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "popover-api"
+    ]
+  },
+  {
+    "id": "CODEPREP-WEB-MCQ-POPOVER-INVOKER-ATTRIBUTE",
+    "category": "Web Platform",
+    "language": "web-platform",
+    "company": "General practice",
+    "topic": "popover-api",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "You have `<div id=\"menu\" popover>…</div>`. Using only HTML (no JavaScript), how do you make a `<button>` toggle it open and closed?",
+    "code": "",
+    "options": [
+      "`<button popovertarget=\"menu\">Toggle</button>`",
+      "`<button popover=\"menu\">Toggle</button>`",
+      "`<button for=\"menu\">Toggle</button>`",
+      "`<button aria-controls=\"menu\">Toggle</button>`"
+    ],
+    "correct_answer": 0,
+    "explanation": "A control button declares the popover it operates with `popovertarget=\"<id>\"`; by default the action is `toggle`, so the same button shows and hides it with no script. You can narrow the action with `popovertargetaction=\"show\"` or `\"hide\"`. `popover` is the attribute on the popover element itself (not the button), `for` is for `<label>`, and `aria-controls` only describes the relationship for assistive tech — it wires up no behavior.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "popover-api"
+    ]
+  },
+  {
+    "id": "CODEPREP-WEB-MCQ-PUSHSTATE",
+    "category": "Web Platform",
+    "language": "web-platform",
+    "company": "General practice",
+    "topic": "history-api",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "In a single-page app router, what happens immediately when you call `history.pushState(state, \"\", \"/profile\")`?",
+    "code": "",
+    "options": [
+      "The browser navigates to `/profile`, requesting it from the server like a normal link click, and the single-page app reloads from scratch",
+      "A `popstate` event fires right away, which is how the router knows to render the new route",
+      "The address bar changes to `/profile` and a new history entry is pushed — no navigation, no server request, and no `popstate`; `popstate` only fires later on back/forward",
+      "Nothing visible changes until the next reload; the URL update is deferred"
+    ],
+    "correct_answer": 2,
+    "explanation": "`pushState` is purely a history/URL mutation: the address bar updates and an entry is pushed, but the document stays put — no unload, no network request, and no History-API event fires, so the router must render the new view itself right after calling it (the newer Navigation API's `navigate` event is the one exception that does fire). `popstate` fires only on history *traversal* (back/forward, `history.back()`), not on `pushState`/`replaceState`. Because the server never sees these client-side URLs, deep-linking or refreshing on `/profile` hits the server cold — which is why SPA hosting needs a catch-all rewrite to `index.html`.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "history-api"
+    ]
+  },
+  {
+    "id": "CODEPREP-WEB-BUG-INNERHTML-XSS",
+    "category": "Web Platform",
+    "language": "JavaScript",
+    "company": "General practice",
+    "topic": "xss",
+    "difficulty": "Hard",
+    "question_type": "Imported licensed MCQ",
+    "question": "This renders a username from the URL into the page. What is the security flaw?",
+    "code": "const name = new URLSearchParams(location.search).get('name');\ndocument.getElementById('greeting').innerHTML = 'Hello, ' + name;",
+    "options": [
+      "Assigning untrusted input to `innerHTML` lets an attacker inject HTML/script (XSS)",
+      "`URLSearchParams` cannot read the query string",
+      "`getElementById` returns a collection, so `.innerHTML` is undefined",
+      "String concatenation with `+` throws when `name` is `null`"
+    ],
+    "correct_answer": 0,
+    "explanation": "`name` is attacker-controllable via the URL, and writing it into `innerHTML` parses it as HTML — a payload like `<img src=x onerror=alert(1)>` executes. This is a DOM-based XSS sink. Use `textContent` (which never parses HTML) for untrusted text, or sanitize before any HTML insertion.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "xss"
+    ]
+  },
+  {
+    "id": "CODEPREP-CSS-MCQ-INLINE-WIDTH-IGNORED",
+    "category": "CSS",
+    "language": "css",
+    "company": "General practice",
+    "topic": "display-values",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "A badge is styled with explicit dimensions, but renders at its text's natural size:\n\n```css\nspan.badge {\n  width: 200px;\n  height: 40px;\n}\n```\n\nWhy do `width` and `height` have no effect here?",
+    "code": "",
+    "options": [
+      "`width` and `height` only apply to elements with a `position` other than `static`",
+      "A `<span>` is `display: inline`, and inline boxes are sized by their content — `width` and `height` don't apply until the display changes (e.g. to `inline-block` or `block`)",
+      "The browser's user-agent stylesheet overrides author-specified dimensions on `<span>` elements",
+      "`width` on a `<span>` only takes effect when `box-sizing: border-box` is set"
+    ],
+    "correct_answer": 1,
+    "explanation": "Non-replaced inline boxes are sized by the text and line boxes they generate: `width`, `height`, and vertical margins simply do not apply to them. The fix is to change the display — `inline-block` keeps the badge flowing in text while making it respect explicit dimensions, and `block` works if it should stand on its own line. Positioning is irrelevant (`width` works fine on static block elements), the UA stylesheet doesn't override author declarations this way, and `box-sizing` only changes what `width` *measures*, not whether it applies.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "display-values"
+    ]
+  },
+  {
+    "id": "CODEPREP-NODE-MCQ-PROCESS-ENV-TYPE",
+    "category": "Node.js",
+    "language": "nodejs",
+    "company": "General practice",
+    "topic": "process-env",
+    "difficulty": "Intro",
+    "question_type": "Imported licensed MCQ",
+    "question": "What is the type of a value read from `process.env.PORT`?",
+    "code": "",
+    "options": [
+      "`string` (or `undefined` if unset)",
+      "`number`",
+      "`string | number` depending on the value",
+      "Always `undefined` until you call `dotenv.config()`"
+    ],
+    "correct_answer": 0,
+    "explanation": "Every value on `process.env` is a string (or `undefined` when the variable is not set). Numeric-looking values like `\"3000\"` are still strings, so you must convert with `Number(process.env.PORT)` before using them as numbers.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "process-env"
+    ]
+  },
+  {
+    "id": "CODEPREP-NODE-MCQ-DIRNAME-COMMONJS",
+    "category": "Node.js",
+    "language": "nodejs",
+    "company": "General practice",
+    "topic": "commonjs",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "In a CommonJS module (a `.js` file loaded with `require`), which of these is a real, module-scoped variable Node injects automatically?",
+    "code": "",
+    "options": [
+      "`__dirname`",
+      "`import.meta.url`",
+      "`globalThis.module`",
+      "`window`"
+    ],
+    "correct_answer": 0,
+    "explanation": "Node wraps every CommonJS module in a function that receives `exports`, `require`, `module`, `__filename`, and `__dirname` as parameters, so `__dirname` is available without importing anything. `import.meta` only exists in ES modules; `window` is a browser global.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "commonjs"
+    ]
+  },
+  {
+    "id": "CODEPREP-NODE-MCQ-STREAM-SERVE-LARGE-FILE",
+    "category": "Node.js",
+    "language": "nodejs",
+    "company": "General practice",
+    "topic": "streams",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "An HTTP handler must send a 2 GB video file to the client. Which approach avoids holding the entire file in memory at once?",
+    "code": "",
+    "options": [
+      "`res.end(fs.readFileSync(path))` — read the whole file synchronously, then send it in one write",
+      "`res.end(await fs.promises.readFile(path))` — read the whole file asynchronously, then send it",
+      "`fs.createReadStream(path).pipe(res)` — stream the file to the response in chunks",
+      "`res.end(Buffer.alloc(2 ** 31))` — preallocate one buffer the size of the file, then send it"
+    ],
+    "correct_answer": 2,
+    "explanation": "`createReadStream(...).pipe(res)` reads the file in fixed-size chunks (default ~64 KB) and writes each to the response as it arrives, so resident memory stays at roughly one chunk regardless of file size. `readFile`/`readFileSync` materialize all 2 GB as a single Buffer before sending. `pipe` also wires up backpressure, pausing the read when the socket can't keep up.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "streams",
+      "backpressure"
+    ]
+  },
+  {
+    "id": "CODEPREP-NODE-MCQ-REQUIRE-RESOLUTION-ORDER",
+    "category": "Node.js",
+    "language": "nodejs",
+    "company": "General practice",
+    "topic": "module-resolution-node",
+    "difficulty": "Hard",
+    "question_type": "Imported licensed MCQ",
+    "question": "When you call `require(\"lodash\")` (a bare specifier, not a relative path), where does Node look first?",
+    "code": "",
+    "options": [
+      "In `node_modules` starting in the current directory, then walking up the parent directories",
+      "Only in the global npm install directory",
+      "In the current directory as a relative file `./lodash`",
+      "In `process.env.NODE_PATH` exclusively"
+    ],
+    "correct_answer": 0,
+    "explanation": "For a bare specifier, Node searches `./node_modules`, then `../node_modules`, then up the directory tree to the filesystem root, using the package's `main`/`exports` to pick the entry file. Global installs and `NODE_PATH` are only consulted after this local walk fails.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "module-resolution-node"
+    ]
+  },
+  {
+    "id": "CODEPREP-NODE-MCQ-WRITE-RETURNS-FALSE",
+    "category": "Node.js",
+    "language": "nodejs",
+    "company": "General practice",
+    "topic": "backpressure",
+    "difficulty": "Hard",
+    "question_type": "Imported licensed MCQ",
+    "question": "While writing to a writable stream, `stream.write(chunk)` returns `false`. What does that mean, and what should a careful producer do?",
+    "code": "",
+    "options": [
+      "The write failed and the chunk was discarded; immediately re-send that same chunk on the next tick",
+      "The internal buffer is past its `highWaterMark`; pause writing and wait for the `'drain'` event before continuing",
+      "The stream has already ended; call `stream.end()` and discard any remaining chunks you meant to write",
+      "Nothing actionable — the return value is purely advisory and the stream safely buffers everything regardless of volume"
+    ],
+    "correct_answer": 1,
+    "explanation": "A `false` return does not mean the write failed — the chunk is still accepted and queued. It signals that buffered data has exceeded `highWaterMark`, i.e. backpressure: keep writing and the buffer (and memory) grow unbounded. The correct response is to stop writing until the stream emits `'drain'`, then resume.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "backpressure",
+      "streams"
+    ]
+  },
+  {
+    "id": "CODEPREP-HTTP-BUG-CREATED-RETURNS-200",
+    "category": "HTTP & APIs",
+    "language": "JavaScript",
+    "company": "General practice",
+    "topic": "status-codes",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "This Express handler creates a new user. From an HTTP-semantics standpoint, what is wrong with the response?",
+    "code": "app.post(\"/users\", async (req, res) => {\n  const user = await db.users.create(req.body);\n  res.status(200).json(user);\n});",
+    "options": [
+      "It should respond `201 Created` (ideally with a `Location` header), not `200 OK`, because a new resource was created",
+      "`POST` cannot create resources; it must use `PUT`",
+      "The response must not include the created user in the body",
+      "Creation responses must always return `204 No Content`"
+    ],
+    "correct_answer": 0,
+    "explanation": "When a request creates a new resource the correct status is `201 Created`, and best practice is to include a `Location` header (e.g. `/users/{id}`) pointing at it (RFC 9110 §15.3.2). `POST` is a perfectly valid way to create a subordinate resource, returning the representation in the body is fine, and `204` would be wrong because there is a body to send.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "status-codes"
+    ]
+  },
+  {
+    "id": "CODEPREP-HTTP-MCQ-CACHE-NO-STORE-VS-NO-CACHE",
+    "category": "HTTP & APIs",
+    "language": "http-apis",
+    "company": "General practice",
+    "topic": "http-caching",
+    "difficulty": "Expert",
+    "question_type": "Imported licensed MCQ",
+    "question": "Which `Cache-Control` directive guarantees that a response is **never written to any cache** (e.g. for a page showing private banking data)?",
+    "code": "",
+    "options": [
+      "no-cache",
+      "no-store",
+      "max-age=0",
+      "must-revalidate"
+    ],
+    "correct_answer": 1,
+    "explanation": "`no-store` forbids any cache from storing the request or response at all (RFC 9111 §5.2.2.5). `no-cache` *does* allow storage but requires revalidation with the origin before reuse; `max-age=0` makes a stored response immediately stale (still revalidatable); `must-revalidate` only forbids serving stale responses once they expire.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "http-caching"
+    ]
+  },
+  {
+    "id": "CODEPREP-SQL-MCQ-SELECT-DISTINCT",
+    "category": "Databases & SQL",
+    "language": "databases-sql",
+    "company": "General practice",
+    "topic": "select-basics",
+    "difficulty": "Intro",
+    "question_type": "Imported licensed MCQ",
+    "question": "Which keyword removes duplicate rows from a `SELECT` result set?",
+    "code": "",
+    "options": [
+      "`DISTINCT`",
+      "`UNIQUE`",
+      "`GROUP`",
+      "`DEDUPE`"
+    ],
+    "correct_answer": 0,
+    "explanation": "`SELECT DISTINCT` collapses rows that are identical across all selected columns into one. `UNIQUE` is a column/table constraint, not a query keyword, and `GROUP BY` aggregates rather than simply de-duplicating.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "select-basics"
+    ]
+  },
+  {
+    "id": "CODEPREP-SQL-BUG-N-PLUS-ONE-LOOP",
+    "category": "Databases & SQL",
+    "language": "sql",
+    "company": "General practice",
+    "topic": "n-plus-one",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "This pseudocode renders a list of posts with their author names but is slow on large lists. What is the performance bug?",
+    "code": "posts = db.query(\"SELECT id, author_id, title FROM posts\")\nfor post in posts:\n    author = db.query(\n        \"SELECT name FROM authors WHERE id = ?\", post.author_id)\n    render(post.title, author.name)",
+    "options": [
+      "It is an N+1 query: 1 query for the posts plus one extra query per post to fetch its author",
+      "The posts query is missing a `WHERE` clause and returns too many columns",
+      "`SELECT name` should be `SELECT *` so the author loads fully",
+      "The loop should run the author query before the posts query"
+    ],
+    "correct_answer": 0,
+    "explanation": "This is the N+1 query problem: one query loads N posts, then the loop fires one additional query per post to fetch its author — N+1 round trips total. Replace it with a single `JOIN` (or a batched `WHERE id IN (...)` over the collected author ids) so the database returns posts and author names in one round trip.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "n-plus-one"
+    ]
+  },
+  {
+    "id": "CODEPREP-SQL-MCQ-PGVECTOR-KNN",
+    "category": "Databases & SQL",
+    "language": "databases-sql",
+    "company": "General practice",
+    "topic": "vector-search-sql",
+    "difficulty": "Hard",
+    "question_type": "Imported licensed MCQ",
+    "question": "Using the pgvector extension, which query returns the 5 rows whose `embedding` is most similar to `$1` by L2 (Euclidean) distance?",
+    "code": "",
+    "options": [
+      "`SELECT * FROM items ORDER BY embedding <-> $1 LIMIT 5`",
+      "`SELECT * FROM items WHERE embedding = $1 LIMIT 5`",
+      "`SELECT * FROM items ORDER BY embedding DESC LIMIT 5`",
+      "`SELECT * FROM items GROUP BY embedding HAVING embedding <-> $1 LIMIT 5`"
+    ],
+    "correct_answer": 0,
+    "explanation": "pgvector adds a `vector` column type and distance operators: `<->` is L2/Euclidean distance, `<=>` is cosine distance, and `<#>` is negative inner product. A k-nearest-neighbour search is expressed as `ORDER BY embedding <-> $query LIMIT k` — order by the chosen distance ascending and cap the result. With no index this is an exact sequential scan computing every distance; adding an approximate index (HNSW or IVFFlat) lets the same `ORDER BY ... LIMIT` query trade a little recall for a large speed-up. Equality (`=`), plain `DESC` ordering, and `GROUP BY` do not express nearest-neighbour search.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "vector-search-sql"
+    ]
+  },
+  {
+    "id": "CODEPREP-SQL-MCQ-ISOLATION-PHANTOM",
+    "category": "Databases & SQL",
+    "language": "databases-sql",
+    "company": "General practice",
+    "topic": "isolation-levels",
+    "difficulty": "Expert",
+    "question_type": "Imported licensed MCQ",
+    "question": "Under the SQL standard, which is the lowest isolation level that prevents phantom reads?",
+    "code": "",
+    "options": [
+      "`SERIALIZABLE`",
+      "`REPEATABLE READ`",
+      "`READ COMMITTED`",
+      "`READ UNCOMMITTED`"
+    ],
+    "correct_answer": 0,
+    "explanation": "By the ANSI SQL definitions, `READ UNCOMMITTED` allows dirty reads, `READ COMMITTED` prevents those but allows non-repeatable reads, `REPEATABLE READ` prevents non-repeatable reads but still permits phantoms, and only `SERIALIZABLE` forbids phantom reads. (PostgreSQL's `REPEATABLE READ` is stronger than the standard and happens to block phantoms too, but the standard's guarantee starts at `SERIALIZABLE`.)",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "isolation-levels"
+    ]
+  },
+  {
+    "id": "CODEPREP-SD-MCQ-STATELESS-HORIZONTAL-SCALE",
+    "category": "System Design",
+    "language": "system-design",
+    "company": "General practice",
+    "topic": "horizontal-vertical",
+    "difficulty": "Easy",
+    "question_type": "Imported licensed MCQ",
+    "question": "Your API runs on a fleet behind a round-robin load balancer, but users intermittently get logged out as requests land on different nodes. The team stores session state in each node's local memory. What is the **single most important** change to enable safe horizontal scaling?",
+    "code": "",
+    "options": [
+      "Move session state out of the app process into a shared store (e.g. Redis) so any node can serve any request",
+      "Enable sticky sessions on the load balancer and keep state in local memory",
+      "Scale each node vertically with more RAM so sessions never get evicted",
+      "Add a CDN in front of the API to cache the session responses"
+    ],
+    "correct_answer": 0,
+    "explanation": "The root problem is that the app nodes are **stateful**: each holds session data only it can see. Externalising state to a shared store makes the nodes interchangeable, which is the precondition for horizontal scaling and for free rolling deploys and failover. Sticky sessions are a workaround, not a fix — they pin users to a node, so a deploy or crash still drops their session and they defeat even load distribution. Vertical scaling (more RAM) raises the ceiling but keeps the state trapped on one box, so the cross-node inconsistency remains. A CDN caches public, cacheable responses; per-user session data is neither, so it does nothing here.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "horizontal-vertical",
+      "scalability"
+    ]
+  },
+  {
+    "id": "CODEPREP-SD-MCQ-TOKEN-BUCKET-VS-LEAKY",
+    "category": "System Design",
+    "language": "system-design",
+    "company": "General practice",
+    "topic": "rate-limiting",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "An API must allow clients a sustained rate of 10 req/s but also tolerate **short bursts** (e.g. a client firing 50 requests after being idle). Which rate-limiting algorithm naturally supports this?",
+    "code": "",
+    "options": [
+      "Token bucket",
+      "Leaky bucket (as a queue with a fixed drain rate)",
+      "Fixed window counter",
+      "A hard concurrency semaphore of 1"
+    ],
+    "correct_answer": 0,
+    "explanation": "**Token bucket** refills tokens at the sustained rate and lets unused tokens accumulate up to the bucket size, so an idle client banks capacity and can spend it in a burst — exactly the behaviour required. A **leaky bucket** smooths output to a fixed drain rate, deliberately flattening bursts, which is the opposite of what we want. A **fixed window counter** is bursty in the wrong way: it permits double the limit across a window boundary while still rejecting legitimate bursts inside a window. A concurrency semaphore of 1 limits parallelism, not request rate, and would serialise the client rather than rate-limit it.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "rate-limiting"
+    ]
+  },
+  {
+    "id": "CODEPREP-SD-MCQ-TRACES-VS-LOGS-METRICS",
+    "category": "System Design",
+    "language": "system-design",
+    "company": "General practice",
+    "topic": "observability-sd",
+    "difficulty": "Expert",
+    "question_type": "Imported licensed MCQ",
+    "question": "A request that fans out across six microservices is intermittently slow, and per-service dashboards each look healthy in isolation. Which observability signal is **purpose-built** to locate where the latency is spent across that single request's path?",
+    "code": "",
+    "options": [
+      "Distributed tracing with a propagated trace/span context across all services",
+      "Per-service aggregate latency metrics (p50/p95 counters)",
+      "Structured logs grepped independently on each service",
+      "An uptime health-check endpoint polled every 30 seconds"
+    ],
+    "correct_answer": 0,
+    "explanation": "**Distributed tracing** stitches together the spans of one request as it crosses service boundaries via a propagated trace context, so you can see exactly which hop consumed the time — the precise need when each service looks fine on its own. Aggregate **metrics** tell you *that* p95 is high but average away the individual slow request and cannot attribute latency across the chain. **Logs** are per-service and unordered relative to each other; without a shared trace id you cannot reliably reconstruct one request's journey across all six. A **health check** only answers up/down liveness and says nothing about per-request latency distribution. Metrics, logs, and traces are complementary, but tracing is the one built for cross-service request attribution.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "observability-sd"
+    ]
+  },
+  {
+    "id": "CODEPREP-AI-MCQ-TOOL-CALLING-FLOW",
+    "category": "AI Engineering",
+    "language": "ai-engineering",
+    "company": "General practice",
+    "topic": "tool-calling",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "When an LLM \"calls a tool\" (function calling), what does the model itself actually produce in the API response?",
+    "code": "",
+    "options": [
+      "The model executes the function on the provider's servers and returns the result",
+      "A structured request naming the tool and its arguments; your application runs it and feeds the result back",
+      "Raw Python that your runtime must `eval` to get the answer",
+      "A natural-language description of the function it wishes existed"
+    ],
+    "correct_answer": 1,
+    "explanation": "Function/tool calling is a protocol, not remote execution: given your tool definitions (name, description, JSON-Schema parameters), the model decides *whether* to call one and emits a structured tool-call with arguments. **Your** code executes the tool, then sends the result back as a tool/function message so the model can use it in its next turn. The provider does not run your code (a) — it has no access to your database or APIs. The model returns structured arguments, not executable code to `eval` (c); `eval`-ing model output would be a serious injection risk. And it is a concrete, parseable call, not a vague wish (d).",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "tool-calling"
+    ]
+  },
+  {
+    "id": "CODEPREP-PY-BUG-DICT-MISSING-KEY",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "dict-set",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "This word-counter raises `KeyError: 'a'` on the very first word. What is the fix?",
+    "code": "def counts(words):\n    d = {}\n    for w in words:\n        d[w] += 1\n    return d\n\nprint(counts(['a', 'a', 'b']))",
+    "options": [
+      "Seed each key first, e.g. `d[w] = d.get(w, 0) + 1` (or use `collections.Counter`)",
+      "Iterate with `for w in d:` instead of `for w in words:`",
+      "Initialise `d = dict()` rather than `d = {}`",
+      "Return inside the loop with `return d` at each step"
+    ],
+    "correct_answer": 0,
+    "explanation": "`d[w] += 1` expands to `d[w] = d[w] + 1`, which reads `d[w]` before it exists and raises `KeyError`. Use `d.get(w, 0) + 1`, a `defaultdict(int)`, or `collections.Counter`.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "dict-set",
+      "collections"
+    ]
+  },
+  {
+    "id": "CODEPREP-PY-MCQ-BOOL-IS-INT-SUBCLASS",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "numeric-model",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "What does `isinstance(True, int)` return, and why?",
+    "code": "",
+    "options": [
+      "`True` — `bool` is a subclass of `int`, so `True` behaves as `1` and `False` as `0`",
+      "`False` — `bool` and `int` are unrelated types",
+      "`False` — `int` is a subclass of `bool`, not the other way around",
+      "It raises a `TypeError` because `True` is not a class instance"
+    ],
+    "correct_answer": 0,
+    "explanation": "`bool` is defined as a subclass of `int` in Python, so `isinstance(True, int)` is `True` and booleans participate in arithmetic — `True + True` is `2`. This is why `isinstance(x, int)` accidentally accepts booleans, and why summing a list of bools counts the `True` values.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "numeric-model",
+      "truthiness"
+    ]
+  },
+  {
+    "id": "CODEPREP-PY-MCQ-CLASSMETHOD-VS-STATICMETHOD",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "classmethod-staticmethod",
+    "difficulty": "Medium",
+    "question_type": "Imported licensed MCQ",
+    "question": "What distinguishes a `@classmethod` from a `@staticmethod`?",
+    "code": "",
+    "options": [
+      "A classmethod receives the class as an implicit first argument (`cls`); a staticmethod receives no implicit first argument at all",
+      "A staticmethod receives the instance (`self`); a classmethod receives nothing",
+      "A classmethod can be called on the class but a staticmethod can only be called on an instance",
+      "There is no difference; the two decorators are aliases"
+    ],
+    "correct_answer": 0,
+    "explanation": "`@classmethod` binds the class to an implicit first parameter `cls`, which is why it can reference class attributes or act as an alternate constructor and respects subclassing. `@staticmethod` gets no implicit argument — it is just a plain function namespaced on the class. Both can be called via the class or an instance.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "classmethod-staticmethod"
+    ]
+  },
+  {
+    "id": "CODEPREP-PY-MCQ-MRO-C3",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "mro",
+    "difficulty": "Expert",
+    "question_type": "Imported licensed MCQ",
+    "question": "Given this diamond, what does `D().who()` return?\n\n```python\nclass A:\n    def who(self): return \"A\"\nclass B(A):\n    def who(self): return \"B\"\nclass C(A):\n    def who(self): return \"C\"\nclass D(B, C):\n    pass\n```",
+    "code": "",
+    "options": [
+      "`\"B\"`",
+      "`\"C\"`",
+      "`\"A\"`",
+      "It raises a `TypeError` for ambiguous inheritance"
+    ],
+    "correct_answer": 0,
+    "explanation": "Python resolves attributes along the C3-linearized method resolution order, which for `D(B, C)` is `D -> B -> C -> A -> object`. The first class on that chain defining `who` is `B`, so `D().who()` returns `\"B\"`. The MRO is what makes cooperative `super()` calls work without re-running shared bases.",
+    "option_explanations": [],
+    "source": {
+      "type": "Open licensed dataset",
+      "name": "CodePrep",
+      "url": "https://github.com/codeprepdev/codeprep-questions",
+      "license": "CC-BY-4.0",
+      "attribution": "CodePrep (https://codeprep.dev), CC-BY-4.0",
+      "verification_status": "Source license and record retained"
+    },
+    "tags": [
+      "mro",
+      "classes"
+    ]
   }
 ]
