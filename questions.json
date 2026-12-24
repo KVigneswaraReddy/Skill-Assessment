@@ -1,0 +1,1463 @@
+[
+  {
+    "id": "C-01",
+    "category": "C Programming",
+    "language": "C",
+    "company": "General practice",
+    "topic": "Loops",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "What does a `for` loop commonly provide?",
+    "code": "",
+    "options": [
+      "A loop with initialization, condition and update",
+      "A function declaration",
+      "A memory allocation",
+      "A file operation"
+    ],
+    "correct_answer": 0,
+    "explanation": "A for loop groups initialization, condition checking and update in its header.",
+    "option_explanations": [
+      "Correct. A for loop groups initialization, condition checking and update in its header.",
+      "Incorrect. The correct answer is A loop with initialization, condition and update. A for loop groups initialization, condition checking and update in its header.",
+      "Incorrect. The correct answer is A loop with initialization, condition and update. A for loop groups initialization, condition checking and update in its header.",
+      "Incorrect. The correct answer is A loop with initialization, condition and update. A for loop groups initialization, condition checking and update in its header."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C Programming",
+      "C",
+      "Loops",
+      "Easy"
+    ]
+  },
+  {
+    "id": "C-02",
+    "category": "C Programming",
+    "language": "C",
+    "company": "General practice",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "What is the first valid index of a C array?",
+    "code": "",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "Depends on the compiler"
+    ],
+    "correct_answer": 1,
+    "explanation": "C arrays use zero-based indexing.",
+    "option_explanations": [
+      "Incorrect. The correct answer is 0. C arrays use zero-based indexing.",
+      "Correct. C arrays use zero-based indexing.",
+      "Incorrect. The correct answer is 0. C arrays use zero-based indexing.",
+      "Incorrect. The correct answer is 0. C arrays use zero-based indexing."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C Programming",
+      "C",
+      "Arrays",
+      "Easy"
+    ]
+  },
+  {
+    "id": "C-03",
+    "category": "C Programming",
+    "language": "C",
+    "company": "General practice",
+    "topic": "Pointers",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "What does `&x` mean in C?",
+    "code": "",
+    "options": [
+      "Value of x",
+      "Address of x",
+      "Size of x",
+      "Null pointer"
+    ],
+    "correct_answer": 1,
+    "explanation": "The address-of operator returns the memory address of its operand.",
+    "option_explanations": [
+      "Incorrect. The correct answer is Address of x. The address-of operator returns the memory address of its operand.",
+      "Correct. The address-of operator returns the memory address of its operand.",
+      "Incorrect. The correct answer is Address of x. The address-of operator returns the memory address of its operand.",
+      "Incorrect. The correct answer is Address of x. The address-of operator returns the memory address of its operand."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C Programming",
+      "C",
+      "Pointers",
+      "Medium"
+    ]
+  },
+  {
+    "id": "C-04",
+    "category": "C Programming",
+    "language": "C",
+    "company": "General practice",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which operator calculates the remainder?",
+    "code": "",
+    "options": [
+      "/",
+      "%",
+      "*",
+      "&&"
+    ],
+    "correct_answer": 1,
+    "explanation": "The modulo operator % returns the remainder of integer division.",
+    "option_explanations": [
+      "Incorrect. The correct answer is %. The modulo operator % returns the remainder of integer division.",
+      "Correct. The modulo operator % returns the remainder of integer division.",
+      "Incorrect. The correct answer is %. The modulo operator % returns the remainder of integer division.",
+      "Incorrect. The correct answer is %. The modulo operator % returns the remainder of integer division."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C Programming",
+      "C",
+      "Operators",
+      "Easy"
+    ]
+  },
+  {
+    "id": "C-05",
+    "category": "C Programming",
+    "language": "C",
+    "company": "General practice",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which function releases memory allocated by malloc?",
+    "code": "",
+    "options": [
+      "delete()",
+      "free()",
+      "remove()",
+      "clear()"
+    ],
+    "correct_answer": 1,
+    "explanation": "free() releases dynamically allocated memory in C.",
+    "option_explanations": [
+      "Incorrect. The correct answer is free(). free() releases dynamically allocated memory in C.",
+      "Correct. free() releases dynamically allocated memory in C.",
+      "Incorrect. The correct answer is free(). free() releases dynamically allocated memory in C.",
+      "Incorrect. The correct answer is free(). free() releases dynamically allocated memory in C."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C Programming",
+      "C",
+      "Memory Management",
+      "Medium"
+    ]
+  },
+  {
+    "id": "CPP-01",
+    "category": "C++",
+    "language": "C++",
+    "company": "General practice",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which concept allows one interface to have multiple implementations?",
+    "code": "",
+    "options": [
+      "Encapsulation",
+      "Polymorphism",
+      "Compilation",
+      "Instantiation"
+    ],
+    "correct_answer": 1,
+    "explanation": "Polymorphism allows a common interface to represent different behaviours.",
+    "option_explanations": [
+      "Incorrect. The correct answer is Polymorphism. Polymorphism allows a common interface to represent different behaviours.",
+      "Correct. Polymorphism allows a common interface to represent different behaviours.",
+      "Incorrect. The correct answer is Polymorphism. Polymorphism allows a common interface to represent different behaviours.",
+      "Incorrect. The correct answer is Polymorphism. Polymorphism allows a common interface to represent different behaviours."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C++",
+      "C++",
+      "OOP",
+      "Easy"
+    ]
+  },
+  {
+    "id": "CPP-02",
+    "category": "C++",
+    "language": "C++",
+    "company": "General practice",
+    "topic": "Classes",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which access specifier restricts access to a class and its friends?",
+    "code": "",
+    "options": [
+      "public",
+      "protected",
+      "private",
+      "static"
+    ],
+    "correct_answer": 2,
+    "explanation": "private members are accessible within the class and its friends.",
+    "option_explanations": [
+      "Incorrect. The correct answer is private. private members are accessible within the class and its friends.",
+      "Incorrect. The correct answer is private. private members are accessible within the class and its friends.",
+      "Correct. private members are accessible within the class and its friends.",
+      "Incorrect. The correct answer is private. private members are accessible within the class and its friends."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C++",
+      "C++",
+      "Classes",
+      "Easy"
+    ]
+  },
+  {
+    "id": "CPP-03",
+    "category": "C++",
+    "language": "C++",
+    "company": "General practice",
+    "topic": "STL",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which STL container provides contiguous storage and indexed access?",
+    "code": "",
+    "options": [
+      "list",
+      "map",
+      "vector",
+      "set"
+    ],
+    "correct_answer": 2,
+    "explanation": "std::vector stores elements contiguously and supports constant-time indexed access.",
+    "option_explanations": [
+      "Incorrect. The correct answer is vector. std::vector stores elements contiguously and supports constant-time indexed access.",
+      "Incorrect. The correct answer is vector. std::vector stores elements contiguously and supports constant-time indexed access.",
+      "Correct. std::vector stores elements contiguously and supports constant-time indexed access.",
+      "Incorrect. The correct answer is vector. std::vector stores elements contiguously and supports constant-time indexed access."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "C++",
+      "C++",
+      "STL",
+      "Medium"
+    ]
+  },
+  {
+    "id": "JAVA-01",
+    "category": "Java",
+    "language": "Java",
+    "company": "General practice",
+    "topic": "Inheritance",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which keyword is used for class inheritance in Java?",
+    "code": "",
+    "options": [
+      "implements",
+      "extends",
+      "inherits",
+      "super"
+    ],
+    "correct_answer": 1,
+    "explanation": "Java classes inherit from another class using extends.",
+    "option_explanations": [
+      "Incorrect. The correct answer is extends. Java classes inherit from another class using extends.",
+      "Correct. Java classes inherit from another class using extends.",
+      "Incorrect. The correct answer is extends. Java classes inherit from another class using extends.",
+      "Incorrect. The correct answer is extends. Java classes inherit from another class using extends."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Java",
+      "Java",
+      "Inheritance",
+      "Easy"
+    ]
+  },
+  {
+    "id": "JAVA-02",
+    "category": "Java",
+    "language": "Java",
+    "company": "General practice",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which Java class is immutable?",
+    "code": "",
+    "options": [
+      "StringBuilder",
+      "StringBuffer",
+      "String",
+      "StringWriter"
+    ],
+    "correct_answer": 2,
+    "explanation": "String objects are immutable; operations create new String objects.",
+    "option_explanations": [
+      "Incorrect. The correct answer is String. String objects are immutable; operations create new String objects.",
+      "Incorrect. The correct answer is String. String objects are immutable; operations create new String objects.",
+      "Correct. String objects are immutable; operations create new String objects.",
+      "Incorrect. The correct answer is String. String objects are immutable; operations create new String objects."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Java",
+      "Java",
+      "Strings",
+      "Easy"
+    ]
+  },
+  {
+    "id": "JAVA-03",
+    "category": "Java",
+    "language": "Java",
+    "company": "General practice",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which block is commonly used for cleanup after try/catch?",
+    "code": "",
+    "options": [
+      "catch",
+      "throw",
+      "finally",
+      "throws"
+    ],
+    "correct_answer": 2,
+    "explanation": "A finally block normally executes after try/catch processing.",
+    "option_explanations": [
+      "Incorrect. The correct answer is finally. A finally block normally executes after try/catch processing.",
+      "Incorrect. The correct answer is finally. A finally block normally executes after try/catch processing.",
+      "Correct. A finally block normally executes after try/catch processing.",
+      "Incorrect. The correct answer is finally. A finally block normally executes after try/catch processing."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Java",
+      "Java",
+      "Exceptions",
+      "Medium"
+    ]
+  },
+  {
+    "id": "PY-01",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which Python collection is immutable?",
+    "code": "",
+    "options": [
+      "list",
+      "dict",
+      "set",
+      "tuple"
+    ],
+    "correct_answer": 3,
+    "explanation": "A tuple is immutable, unlike lists, dictionaries and sets.",
+    "option_explanations": [
+      "Incorrect. The correct answer is tuple. A tuple is immutable, unlike lists, dictionaries and sets.",
+      "Incorrect. The correct answer is tuple. A tuple is immutable, unlike lists, dictionaries and sets.",
+      "Incorrect. The correct answer is tuple. A tuple is immutable, unlike lists, dictionaries and sets.",
+      "Correct. A tuple is immutable, unlike lists, dictionaries and sets."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Python",
+      "Python",
+      "Data Types",
+      "Easy"
+    ]
+  },
+  {
+    "id": "PY-02",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "Loops",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which keyword skips to the next loop iteration?",
+    "code": "",
+    "options": [
+      "break",
+      "continue",
+      "pass",
+      "raise"
+    ],
+    "correct_answer": 1,
+    "explanation": "continue skips the rest of the current iteration.",
+    "option_explanations": [
+      "Incorrect. The correct answer is continue. continue skips the rest of the current iteration.",
+      "Correct. continue skips the rest of the current iteration.",
+      "Incorrect. The correct answer is continue. continue skips the rest of the current iteration.",
+      "Incorrect. The correct answer is continue. continue skips the rest of the current iteration."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Python",
+      "Python",
+      "Loops",
+      "Easy"
+    ]
+  },
+  {
+    "id": "PY-03",
+    "category": "Python",
+    "language": "Python",
+    "company": "General practice",
+    "topic": "Comprehensions",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "What is `[x*x for x in range(3)]`?",
+    "code": "",
+    "options": [
+      "[1, 4, 9]",
+      "[0, 1, 4]",
+      "[0, 1, 2]",
+      "[0, 1, 4, 9]"
+    ],
+    "correct_answer": 1,
+    "explanation": "range(3) yields 0, 1, 2; their squares are 0, 1, 4.",
+    "option_explanations": [
+      "Incorrect. The correct answer is [0, 1, 4]. range(3) yields 0, 1, 2; their squares are 0, 1, 4.",
+      "Correct. range(3) yields 0, 1, 2; their squares are 0, 1, 4.",
+      "Incorrect. The correct answer is [0, 1, 4]. range(3) yields 0, 1, 2; their squares are 0, 1, 4.",
+      "Incorrect. The correct answer is [0, 1, 4]. range(3) yields 0, 1, 2; their squares are 0, 1, 4."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Python",
+      "Python",
+      "Comprehensions",
+      "Medium"
+    ]
+  },
+  {
+    "id": "JS-01",
+    "category": "JavaScript",
+    "language": "JavaScript",
+    "company": "General practice",
+    "topic": "Equality",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which operator checks strict equality without type coercion?",
+    "code": "",
+    "options": [
+      "==",
+      "=",
+      "===",
+      "!="
+    ],
+    "correct_answer": 2,
+    "explanation": "The === operator compares both type and value.",
+    "option_explanations": [
+      "Incorrect. The correct answer is ===. The === operator compares both type and value.",
+      "Incorrect. The correct answer is ===. The === operator compares both type and value.",
+      "Correct. The === operator compares both type and value.",
+      "Incorrect. The correct answer is ===. The === operator compares both type and value."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "JavaScript",
+      "JavaScript",
+      "Equality",
+      "Medium"
+    ]
+  },
+  {
+    "id": "JS-02",
+    "category": "JavaScript",
+    "language": "JavaScript",
+    "company": "General practice",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which method adds an element to the end of an array?",
+    "code": "",
+    "options": [
+      "pop()",
+      "shift()",
+      "push()",
+      "unshift()"
+    ],
+    "correct_answer": 2,
+    "explanation": "push() appends elements to the end of an array.",
+    "option_explanations": [
+      "Incorrect. The correct answer is push(). push() appends elements to the end of an array.",
+      "Incorrect. The correct answer is push(). push() appends elements to the end of an array.",
+      "Correct. push() appends elements to the end of an array.",
+      "Incorrect. The correct answer is push(). push() appends elements to the end of an array."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "JavaScript",
+      "JavaScript",
+      "Arrays",
+      "Easy"
+    ]
+  },
+  {
+    "id": "QA-01",
+    "category": "Quantitative Aptitude",
+    "language": "Quantitative Aptitude",
+    "company": "General practice",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "What is 20% of 250?",
+    "code": "",
+    "options": [
+      "25",
+      "40",
+      "50",
+      "60"
+    ],
+    "correct_answer": 2,
+    "explanation": "20/100 × 250 = 50.",
+    "option_explanations": [
+      "Incorrect. The correct answer is 50. 20/100 × 250 = 50.",
+      "Incorrect. The correct answer is 50. 20/100 × 250 = 50.",
+      "Correct. 20/100 × 250 = 50.",
+      "Incorrect. The correct answer is 50. 20/100 × 250 = 50."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Quantitative Aptitude",
+      "Quantitative Aptitude",
+      "Percentages",
+      "Easy"
+    ]
+  },
+  {
+    "id": "QA-02",
+    "category": "Quantitative Aptitude",
+    "language": "Quantitative Aptitude",
+    "company": "General practice",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "An item costs ₹800 and sells for ₹1,000. Find profit percentage.",
+    "code": "",
+    "options": [
+      "20%",
+      "22.5%",
+      "25%",
+      "30%"
+    ],
+    "correct_answer": 2,
+    "explanation": "Profit is ₹200. Profit percentage = 200/800 × 100 = 25%.",
+    "option_explanations": [
+      "Incorrect. The correct answer is 25%. Profit is ₹200. Profit percentage = 200/800 × 100 = 25%.",
+      "Incorrect. The correct answer is 25%. Profit is ₹200. Profit percentage = 200/800 × 100 = 25%.",
+      "Correct. Profit is ₹200. Profit percentage = 200/800 × 100 = 25%.",
+      "Incorrect. The correct answer is 25%. Profit is ₹200. Profit percentage = 200/800 × 100 = 25%."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Quantitative Aptitude",
+      "Quantitative Aptitude",
+      "Profit and Loss",
+      "Medium"
+    ]
+  },
+  {
+    "id": "QA-03",
+    "category": "Quantitative Aptitude",
+    "language": "Quantitative Aptitude",
+    "company": "General practice",
+    "topic": "Averages",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Find the average of 8, 12 and 16.",
+    "code": "",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "correct_answer": 2,
+    "explanation": "(8 + 12 + 16) / 3 = 12.",
+    "option_explanations": [
+      "Incorrect. The correct answer is 12. (8 + 12 + 16) / 3 = 12.",
+      "Incorrect. The correct answer is 12. (8 + 12 + 16) / 3 = 12.",
+      "Correct. (8 + 12 + 16) / 3 = 12.",
+      "Incorrect. The correct answer is 12. (8 + 12 + 16) / 3 = 12."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Quantitative Aptitude",
+      "Quantitative Aptitude",
+      "Averages",
+      "Easy"
+    ]
+  },
+  {
+    "id": "LR-01",
+    "category": "Logical Reasoning",
+    "language": "Logical Reasoning",
+    "company": "General practice",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Find the next number: 2, 4, 8, 16, __.",
+    "code": "",
+    "options": [
+      "24",
+      "30",
+      "32",
+      "34"
+    ],
+    "correct_answer": 2,
+    "explanation": "Each term is multiplied by 2, so the next term is 32.",
+    "option_explanations": [
+      "Incorrect. The correct answer is 32. Each term is multiplied by 2, so the next term is 32.",
+      "Incorrect. The correct answer is 32. Each term is multiplied by 2, so the next term is 32.",
+      "Correct. Each term is multiplied by 2, so the next term is 32.",
+      "Incorrect. The correct answer is 32. Each term is multiplied by 2, so the next term is 32."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Logical Reasoning",
+      "Logical Reasoning",
+      "Number Series",
+      "Easy"
+    ]
+  },
+  {
+    "id": "LR-02",
+    "category": "Logical Reasoning",
+    "language": "Logical Reasoning",
+    "company": "General practice",
+    "topic": "Coding and Decoding",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "If CAT becomes DBU by shifting each letter forward one place, DOG becomes:",
+    "code": "",
+    "options": [
+      "EPH",
+      "CNG",
+      "FPI",
+      "EOG"
+    ],
+    "correct_answer": 0,
+    "explanation": "D→E, O→P and G→H.",
+    "option_explanations": [
+      "Correct. D→E, O→P and G→H.",
+      "Incorrect. The correct answer is EPH. D→E, O→P and G→H.",
+      "Incorrect. The correct answer is EPH. D→E, O→P and G→H.",
+      "Incorrect. The correct answer is EPH. D→E, O→P and G→H."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Logical Reasoning",
+      "Logical Reasoning",
+      "Coding and Decoding",
+      "Medium"
+    ]
+  },
+  {
+    "id": "LR-03",
+    "category": "Logical Reasoning",
+    "language": "Logical Reasoning",
+    "company": "General practice",
+    "topic": "Directions",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Walk 3 km north and 4 km east. How far from the start?",
+    "code": "",
+    "options": [
+      "4 km",
+      "5 km",
+      "6 km",
+      "7 km"
+    ],
+    "correct_answer": 1,
+    "explanation": "By Pythagoras, distance = √(3² + 4²) = 5 km.",
+    "option_explanations": [
+      "Incorrect. The correct answer is 5 km. By Pythagoras, distance = √(3² + 4²) = 5 km.",
+      "Correct. By Pythagoras, distance = √(3² + 4²) = 5 km.",
+      "Incorrect. The correct answer is 5 km. By Pythagoras, distance = √(3² + 4²) = 5 km.",
+      "Incorrect. The correct answer is 5 km. By Pythagoras, distance = √(3² + 4²) = 5 km."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Logical Reasoning",
+      "Logical Reasoning",
+      "Directions",
+      "Easy"
+    ]
+  },
+  {
+    "id": "DSA-01",
+    "category": "Data Structures and Algorithms",
+    "language": "DSA",
+    "company": "General practice",
+    "topic": "Stacks",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which principle does a stack follow?",
+    "code": "",
+    "options": [
+      "FIFO",
+      "LIFO",
+      "Random access",
+      "Priority"
+    ],
+    "correct_answer": 1,
+    "explanation": "A stack is Last In, First Out.",
+    "option_explanations": [
+      "Incorrect. The correct answer is LIFO. A stack is Last In, First Out.",
+      "Correct. A stack is Last In, First Out.",
+      "Incorrect. The correct answer is LIFO. A stack is Last In, First Out.",
+      "Incorrect. The correct answer is LIFO. A stack is Last In, First Out."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Data Structures and Algorithms",
+      "DSA",
+      "Stacks",
+      "Easy"
+    ]
+  },
+  {
+    "id": "DSA-02",
+    "category": "Data Structures and Algorithms",
+    "language": "DSA",
+    "company": "General practice",
+    "topic": "Binary Search",
+    "difficulty": "Medium",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "What is binary search time complexity on a sorted array?",
+    "code": "",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "correct_answer": 1,
+    "explanation": "Each comparison halves the remaining search interval.",
+    "option_explanations": [
+      "Incorrect. The correct answer is O(log n). Each comparison halves the remaining search interval.",
+      "Correct. Each comparison halves the remaining search interval.",
+      "Incorrect. The correct answer is O(log n). Each comparison halves the remaining search interval.",
+      "Incorrect. The correct answer is O(log n). Each comparison halves the remaining search interval."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Data Structures and Algorithms",
+      "DSA",
+      "Binary Search",
+      "Medium"
+    ]
+  },
+  {
+    "id": "DBMS-01",
+    "category": "DBMS",
+    "language": "DBMS",
+    "company": "General practice",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "Which SQL command retrieves records?",
+    "code": "",
+    "options": [
+      "GET",
+      "FETCH TABLE",
+      "SELECT",
+      "OPEN"
+    ],
+    "correct_answer": 2,
+    "explanation": "SELECT retrieves rows from one or more database tables.",
+    "option_explanations": [
+      "Incorrect. The correct answer is SELECT. SELECT retrieves rows from one or more database tables.",
+      "Incorrect. The correct answer is SELECT. SELECT retrieves rows from one or more database tables.",
+      "Correct. SELECT retrieves rows from one or more database tables.",
+      "Incorrect. The correct answer is SELECT. SELECT retrieves rows from one or more database tables."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "DBMS",
+      "DBMS",
+      "SQL",
+      "Easy"
+    ]
+  },
+  {
+    "id": "OS-01",
+    "category": "Operating Systems",
+    "language": "Operating Systems",
+    "company": "General practice",
+    "topic": "Processes",
+    "difficulty": "Easy",
+    "question_type": "Conceptual / logic MCQ",
+    "question": "A program in execution is called a:",
+    "code": "",
+    "options": [
+      "File",
+      "Process",
+      "Compiler",
+      "Scheduler"
+    ],
+    "correct_answer": 1,
+    "explanation": "A process is an instance of a program in execution.",
+    "option_explanations": [
+      "Incorrect. The correct answer is Process. A process is an instance of a program in execution.",
+      "Correct. A process is an instance of a program in execution.",
+      "Incorrect. The correct answer is Process. A process is an instance of a program in execution.",
+      "Incorrect. The correct answer is Process. A process is an instance of a program in execution."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Operating Systems",
+      "Operating Systems",
+      "Processes",
+      "Easy"
+    ]
+  },
+  {
+    "id": "PC-001",
+    "category": "Pseudocode",
+    "language": "Pseudocode",
+    "company": "General practice",
+    "topic": "Logic",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "What is the output? SET x = 3; SET y = 2; PRINT x * y + 1",
+    "code": "",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": 2,
+    "explanation": "Multiplication is evaluated before addition: 3 × 2 + 1 = 7.",
+    "option_explanations": [
+      "Incorrect. Multiplication is evaluated before addition: 3 × 2 + 1 = 7.",
+      "Incorrect. Multiplication is evaluated before addition: 3 × 2 + 1 = 7.",
+      "Correct. Multiplication is evaluated before addition: 3 × 2 + 1 = 7.",
+      "Incorrect. Multiplication is evaluated before addition: 3 × 2 + 1 = 7."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Pseudocode",
+      "Logic",
+      "Easy"
+    ]
+  },
+  {
+    "id": "PC-002",
+    "category": "Pseudocode",
+    "language": "Pseudocode",
+    "company": "General practice",
+    "topic": "Loops",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "How many times does this loop execute? FOR i = 1 TO 5 PRINT i",
+    "code": "",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "Infinite"
+    ],
+    "correct_answer": 1,
+    "explanation": "The inclusive range from 1 through 5 contains five iterations.",
+    "option_explanations": [
+      "Incorrect. The inclusive range from 1 through 5 contains five iterations.",
+      "Correct. The inclusive range from 1 through 5 contains five iterations.",
+      "Incorrect. The inclusive range from 1 through 5 contains five iterations.",
+      "Incorrect. The inclusive range from 1 through 5 contains five iterations."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Pseudocode",
+      "Loops",
+      "Easy"
+    ]
+  },
+  {
+    "id": "PC-003",
+    "category": "Pseudocode",
+    "language": "Pseudocode",
+    "company": "General practice",
+    "topic": "Conditionals",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "SET n = 12. IF n MOD 2 = 0 THEN PRINT n / 2 ELSE PRINT n * 2. What is printed?",
+    "code": "",
+    "options": [
+      "6",
+      "12",
+      "24",
+      "0"
+    ],
+    "correct_answer": 0,
+    "explanation": "12 is even, so the true branch prints 12 / 2 = 6.",
+    "option_explanations": [
+      "Correct. 12 is even, so the true branch prints 12 / 2 = 6.",
+      "Incorrect. 12 is even, so the true branch prints 12 / 2 = 6.",
+      "Incorrect. 12 is even, so the true branch prints 12 / 2 = 6.",
+      "Incorrect. 12 is even, so the true branch prints 12 / 2 = 6."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Pseudocode",
+      "Conditionals",
+      "Medium"
+    ]
+  },
+  {
+    "id": "PC-004",
+    "category": "Pseudocode",
+    "language": "Pseudocode",
+    "company": "General practice",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "A[0..3] = [4, 7, 2, 9]. SET s = 0. FOR i = 0 TO 3: s = s + A[i]. PRINT s.",
+    "code": "",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correct_answer": 2,
+    "explanation": "The sum is 4 + 7 + 2 + 9 = 22.",
+    "option_explanations": [
+      "Incorrect. The sum is 4 + 7 + 2 + 9 = 22.",
+      "Incorrect. The sum is 4 + 7 + 2 + 9 = 22.",
+      "Correct. The sum is 4 + 7 + 2 + 9 = 22.",
+      "Incorrect. The sum is 4 + 7 + 2 + 9 = 22."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Pseudocode",
+      "Arrays",
+      "Medium"
+    ]
+  },
+  {
+    "id": "SL-001",
+    "category": "Sudocode Logic",
+    "language": "Pseudocode",
+    "company": "General practice",
+    "topic": "Output Tracing",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "A number is initialized to 1. It is doubled three times. What is the final value?",
+    "code": "",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "correct_answer": 2,
+    "explanation": "Repeated doubling gives 1 → 2 → 4 → 8.",
+    "option_explanations": [
+      "Incorrect. Repeated doubling gives 1 → 2 → 4 → 8.",
+      "Incorrect. Repeated doubling gives 1 → 2 → 4 → 8.",
+      "Correct. Repeated doubling gives 1 → 2 → 4 → 8.",
+      "Incorrect. Repeated doubling gives 1 → 2 → 4 → 8."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Sudocode Logic",
+      "Output Tracing",
+      "Easy"
+    ]
+  },
+  {
+    "id": "SL-002",
+    "category": "Sudocode Logic",
+    "language": "Pseudocode",
+    "company": "General practice",
+    "topic": "Number Logic",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "What is the smallest positive integer divisible by both 6 and 8?",
+    "code": "",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "48"
+    ],
+    "correct_answer": 2,
+    "explanation": "The least common multiple of 6 and 8 is 24.",
+    "option_explanations": [
+      "Incorrect. The least common multiple of 6 and 8 is 24.",
+      "Incorrect. The least common multiple of 6 and 8 is 24.",
+      "Correct. The least common multiple of 6 and 8 is 24.",
+      "Incorrect. The least common multiple of 6 and 8 is 24."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Sudocode Logic",
+      "Number Logic",
+      "Medium"
+    ]
+  },
+  {
+    "id": "VA-001",
+    "category": "Verbal Ability",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "Choose the closest meaning of 'concise'.",
+    "code": "",
+    "options": [
+      "Brief",
+      "Confusing",
+      "Delayed",
+      "Decorative"
+    ],
+    "correct_answer": 0,
+    "explanation": "Concise means expressing an idea in few words.",
+    "option_explanations": [
+      "Correct. Concise means expressing an idea in few words.",
+      "Incorrect. Concise means expressing an idea in few words.",
+      "Incorrect. Concise means expressing an idea in few words.",
+      "Incorrect. Concise means expressing an idea in few words."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Verbal Ability",
+      "Synonyms",
+      "Easy"
+    ]
+  },
+  {
+    "id": "VA-002",
+    "category": "Verbal Ability",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "Choose the antonym of 'expand'.",
+    "code": "",
+    "options": [
+      "Extend",
+      "Enlarge",
+      "Contract",
+      "Increase"
+    ],
+    "correct_answer": 2,
+    "explanation": "Contract means to become smaller, the opposite of expand.",
+    "option_explanations": [
+      "Incorrect. Contract means to become smaller, the opposite of expand.",
+      "Incorrect. Contract means to become smaller, the opposite of expand.",
+      "Correct. Contract means to become smaller, the opposite of expand.",
+      "Incorrect. Contract means to become smaller, the opposite of expand."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Verbal Ability",
+      "Antonyms",
+      "Easy"
+    ]
+  },
+  {
+    "id": "VA-003",
+    "category": "Verbal Ability",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Sentence Completion",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "The committee has ____ its final decision.",
+    "code": "",
+    "options": [
+      "made",
+      "make",
+      "making",
+      "makes"
+    ],
+    "correct_answer": 0,
+    "explanation": "The present perfect construction 'has' takes the past participle 'made'.",
+    "option_explanations": [
+      "Correct. The present perfect construction 'has' takes the past participle 'made'.",
+      "Incorrect. The present perfect construction 'has' takes the past participle 'made'.",
+      "Incorrect. The present perfect construction 'has' takes the past participle 'made'.",
+      "Incorrect. The present perfect construction 'has' takes the past participle 'made'."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Verbal Ability",
+      "Sentence Completion",
+      "Medium"
+    ]
+  },
+  {
+    "id": "EG-001",
+    "category": "English Grammar",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Articles",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "Choose the correct article: She is ____ honest person.",
+    "code": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_answer": 1,
+    "explanation": "Use 'an' before a vowel sound. Honest begins with a silent h.",
+    "option_explanations": [
+      "Incorrect. Use 'an' before a vowel sound. Honest begins with a silent h.",
+      "Correct. Use 'an' before a vowel sound. Honest begins with a silent h.",
+      "Incorrect. Use 'an' before a vowel sound. Honest begins with a silent h.",
+      "Incorrect. Use 'an' before a vowel sound. Honest begins with a silent h."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "English Grammar",
+      "Articles",
+      "Easy"
+    ]
+  },
+  {
+    "id": "EG-002",
+    "category": "English Grammar",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "Neither of the answers ____ correct.",
+    "code": "",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "correct_answer": 2,
+    "explanation": "'Neither' is treated as singular in this construction, so use 'is'.",
+    "option_explanations": [
+      "Incorrect. 'Neither' is treated as singular in this construction, so use 'is'.",
+      "Incorrect. 'Neither' is treated as singular in this construction, so use 'is'.",
+      "Correct. 'Neither' is treated as singular in this construction, so use 'is'.",
+      "Incorrect. 'Neither' is treated as singular in this construction, so use 'is'."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "English Grammar",
+      "Subject-Verb Agreement",
+      "Medium"
+    ]
+  },
+  {
+    "id": "EG-003",
+    "category": "English Grammar",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Tenses",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "By next Monday, they ____ the project.",
+    "code": "",
+    "options": [
+      "complete",
+      "completed",
+      "will have completed",
+      "are completing"
+    ],
+    "correct_answer": 2,
+    "explanation": "Future perfect describes an action completed before a future time.",
+    "option_explanations": [
+      "Incorrect. Future perfect describes an action completed before a future time.",
+      "Incorrect. Future perfect describes an action completed before a future time.",
+      "Correct. Future perfect describes an action completed before a future time.",
+      "Incorrect. Future perfect describes an action completed before a future time."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "English Grammar",
+      "Tenses",
+      "Easy"
+    ]
+  },
+  {
+    "id": "RC-001",
+    "category": "Reading Comprehension",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Main Idea",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "Passage: Urban trees provide shade, reduce surface temperatures and absorb some air pollutants. Cities that protect tree cover can make streets more comfortable during hot weather. What is the main idea?",
+    "code": "",
+    "options": [
+      "Trees only improve appearance",
+      "Urban trees provide environmental and comfort benefits",
+      "Trees increase city temperatures",
+      "Pollution is unrelated to trees"
+    ],
+    "correct_answer": 1,
+    "explanation": "The passage summarizes several practical benefits of urban trees.",
+    "option_explanations": [
+      "Incorrect. The passage summarizes several practical benefits of urban trees.",
+      "Correct. The passage summarizes several practical benefits of urban trees.",
+      "Incorrect. The passage summarizes several practical benefits of urban trees.",
+      "Incorrect. The passage summarizes several practical benefits of urban trees."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Reading Comprehension",
+      "Main Idea",
+      "Medium"
+    ]
+  },
+  {
+    "id": "RC-002",
+    "category": "Reading Comprehension",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Inference",
+    "difficulty": "Medium",
+    "question_type": "Original practice MCQ",
+    "question": "Passage: A library extended its evening hours after students reported difficulty visiting during the day. Attendance increased most on weekdays. What can reasonably be inferred?",
+    "code": "",
+    "options": [
+      "No students visited before",
+      "The extended hours helped some students visit",
+      "The library closed on weekends",
+      "All visitors are students"
+    ],
+    "correct_answer": 1,
+    "explanation": "The increased weekday attendance suggests the schedule change improved access for some students.",
+    "option_explanations": [
+      "Incorrect. The increased weekday attendance suggests the schedule change improved access for some students.",
+      "Correct. The increased weekday attendance suggests the schedule change improved access for some students.",
+      "Incorrect. The increased weekday attendance suggests the schedule change improved access for some students.",
+      "Incorrect. The increased weekday attendance suggests the schedule change improved access for some students."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Reading Comprehension",
+      "Inference",
+      "Medium"
+    ]
+  },
+  {
+    "id": "RC-003",
+    "category": "Reading Comprehension",
+    "language": "General Aptitude",
+    "company": "General practice",
+    "topic": "Vocabulary in Context",
+    "difficulty": "Easy",
+    "question_type": "Original practice MCQ",
+    "question": "Passage: The team adopted a 'pragmatic' approach, choosing a solution that could be implemented quickly with available resources. Pragmatic most nearly means:",
+    "code": "",
+    "options": [
+      "Theoretical",
+      "Practical",
+      "Uncertain",
+      "Expensive"
+    ],
+    "correct_answer": 1,
+    "explanation": "The context defines pragmatic as practical and workable.",
+    "option_explanations": [
+      "Incorrect. The context defines pragmatic as practical and workable.",
+      "Correct. The context defines pragmatic as practical and workable.",
+      "Incorrect. The context defines pragmatic as practical and workable.",
+      "Incorrect. The context defines pragmatic as practical and workable."
+    ],
+    "source": {
+      "type": "Original practice question",
+      "url": "",
+      "verification_status": "Reviewed sample"
+    },
+    "tags": [
+      "Reading Comprehension",
+      "Vocabulary in Context",
+      "Easy"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "NEW-001",
+  "category": "C Programming",
+  "language": "C",
+  "company": "General practice",
+  "topic": "Loops",
+  "difficulty": "Easy",
+  "question_type": "Conceptual MCQ",
+  "question": "Enter question text",
+  "code": "",
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "correct_answer": 0,
+  "explanation": "Enter a clear explanation",
+  "option_explanations": [
+    "Correct because...",
+    "Incorrect because...",
+    "Incorrect because...",
+    "Incorrect because..."
+  ],
+  "source": {
+    "type": "Original practice question",
+    "url": "",
+    "verification_status": "Reviewed"
+  },
+  "tags": [
+    "C",
+    "Loops"
+  ]
+}
