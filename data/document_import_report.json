@@ -1,10 +1,31 @@
 {
-  "updated_on": "2026-12-24",
-  "existing_before_import": 41,
+  "updated_on": "2026-12-25",
+  "existing_before_import": 75,
   "added_this_run": 0,
-  "total_questions": 41,
-  "skipped_unanswered_or_unparsed": 0,
-  "files": [],
+  "total_questions": 75,
+  "skipped_unanswered_or_unparsed": 29,
+  "files": [
+    {
+      "file": "question-pdfs/QA LR product-aptitude_problems.pdf",
+      "categories": [
+        "No category detected"
+      ],
+      "extracted": 0,
+      "added": 0,
+      "unanswered_or_unparsed": 18,
+      "status": "processed"
+    },
+    {
+      "file": "question-pdfs/QA LR service-aptitude_problems.pdf",
+      "categories": [
+        "No category detected"
+      ],
+      "extracted": 0,
+      "added": 0,
+      "unanswered_or_unparsed": 11,
+      "status": "processed"
+    }
+  ],
   "errors": [],
   "note": "Only four-option MCQs with a detected answer key are auto-imported. Questions are categorized individually when possible and appended to the normal course bank. Review extracted content before formal assessment."
 }
